@@ -1,5 +1,3 @@
-## Getting Started
-
 Unzip the download into the directory where you want to deploy into.
 
 ### Set the paths
