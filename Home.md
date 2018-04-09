@@ -1,0 +1,18 @@
+## Getting Started
+
+Unzip the download into the directory where you want to deploy into.
+
+### Set the paths
+You will find two variables in the global.php names APP_ROOT and FILES_ROOT
+Let's say you want to deploy into C:/xampp/htdocs/MyApp
+
+your variables should then be set like this
+
+`
+define("APP_ROOT", "/MyApp");
+define("FILES_ROOT", $_SERVER["DOCUMENT_ROOT"]."/MyApp");
+`
+### Linking your database
+Just below the APP_ROOT and FILES_ROOT you will find a bunch of define statements.
+Manuplate them to initialise your database connection
+
