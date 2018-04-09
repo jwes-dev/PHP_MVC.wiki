@@ -1,4 +1,5 @@
 Unzip the download into the directory where you want to deploy into.
+To run your PHP application you need a remote PHP host or a local php host like XAMPP. You can download XAMPP from [here](https://www.apachefriends.org/download.html)
 
 ### Set the paths
 You will find two variables in the global.php names APP_ROOT and FILES_ROOT
