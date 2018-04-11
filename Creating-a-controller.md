@@ -25,7 +25,8 @@ In the Views folder create a sub folder and name it as <controller_name>(In our 
 Copy paste the below code in the index.php
 
 
-`<?php
+`
+<?php
     $Context->Title = "Home";
     function RenderBody(){
 ?>
