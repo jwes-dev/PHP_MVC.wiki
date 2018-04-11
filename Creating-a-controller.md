@@ -24,8 +24,8 @@ Once your controller is ready you can choose to either deliver the raw data or t
 In the Views folder create a sub folder and name it as <controller_name>(In our example 'Home'). Then create a file names Index.php in this folder.
 Copy paste the below code in the index.php
 
-`
-<?php
+
+`<?php
     $Context->Title = "Home";
     function RenderBody(){
 ?>
