@@ -8,15 +8,13 @@ Creating a controller means to create a resource. The resource can be a raw data
 
 Add a new file to the controllers page and name it as <controller_name>Controller.php. Then create a class like below
 
-`
-class HomeController
++class HomeController
 {
     public function Index()
     {
         $this->View();
     }
-}
-`
+}+
 
 Once your controller is ready you can choose to either deliver the raw data or through a normal html page.
 
@@ -25,7 +23,7 @@ In the Views folder create a sub folder and name it as <controller_name>(In our 
 Copy paste the below code in the index.php
 
 
-`
++
 <?php
     $Context->Title = "Home";
     function RenderBody(){
@@ -35,6 +33,6 @@ Copy paste the below code in the index.php
 <?php
     }
 ?>
-`
++
 
 Your first Action is ready. Now you can call the action by using the path <controler_name>/<action_name>. In this case Home/Index
